@@ -4,3 +4,10 @@ dist/
 *.crx
 *.zip
 *.pem
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
